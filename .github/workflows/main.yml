@@ -38,5 +38,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: OverlayPanel-APK
-          path: OverlayPanel/app/build/outputs/apk/debug/ap
-          p-debug.apk
+          path: '**/app-debug.apk'
